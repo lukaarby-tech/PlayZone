@@ -1,0 +1,19 @@
+<section class="page-intro"><span class="eyebrow">NAČRTUJ SVOJO IGRO</span><h1>Rezervacija <em>termina.</em></h1><p>Izberi igrišče in pripravi osnovne podatke za želeni termin.</p></section>
+<section class="reservation-layout">
+  <mat-card class="reservation-form-card" appearance="outlined">
+    <mat-card-content>
+      <span class="form-step">KORAK 1 / 1</span><h2>Podrobnosti rezervacije</h2><p class="form-description">Izberi termin, ki ustreza tvoji ekipi.</p>
+      <div class="form-grid">
+        <mat-form-field appearance="outline" class="full-field"><mat-label>Športno igrišče</mat-label><mat-select name="court"><mat-option value="mestni">Športni park Mestni – Ptuj</mat-option><mat-option value="drava">Košarkarsko igrišče Drava – Maribor</mat-option><mat-option value="zeleni">Tenis center Zeleni – Celje</mat-option><mat-option value="park">Odbojkarsko igrišče Park – Murska Sobota</mat-option></mat-select></mat-form-field>
+        <mat-form-field appearance="outline"><mat-label>Datum</mat-label><input matInput type="date" name="date"></mat-form-field>
+        <mat-form-field appearance="outline"><mat-label>Začetek termina</mat-label><mat-select name="time"><mat-option value="16">16:00</mat-option><mat-option value="17">17:00</mat-option><mat-option value="18">18:00</mat-option><mat-option value="19">19:00</mat-option></mat-select></mat-form-field>
+        <mat-form-field appearance="outline"><mat-label>Trajanje</mat-label><mat-select name="duration"><mat-option value="1">1 ura</mat-option><mat-option value="2">2 uri</mat-option><mat-option value="3">3 ure</mat-option></mat-select></mat-form-field>
+        <mat-form-field appearance="outline"><mat-label>Število igralcev</mat-label><mat-select name="players"><mat-option value="2-4">2–4</mat-option><mat-option value="5-8">5–8</mat-option><mat-option value="9-12">9–12</mat-option><mat-option value="12+">Več kot 12</mat-option></mat-select></mat-form-field>
+        <mat-form-field appearance="outline" class="full-field"><mat-label>Dodatna opomba</mat-label><textarea matInput rows="3" name="note" placeholder="Npr. potrebujemo žoge ali garderobo …"></textarea></mat-form-field>
+      </div>
+      <div class="form-info"><fa-icon [icon]="faCircleInfo"></fa-icon><span>To je predstavitveni obrazec. Rezervacija se v tej različici ne pošlje in ne shrani.</span></div>
+      <a mat-flat-button class="submit-reservation" routerLink="/prijava">Nadaljuj na prijavo</a>
+    </mat-card-content>
+  </mat-card>
+  <aside class="reservation-aside"><div class="aside-illustration"><div class="aside-court-lines"></div><span class="aside-ball">⚽</span></div><h3>Pripravi ekipo.</h3><p>Izberi primeren termin, obvesti soigralce in se vidimo na igrišču.</p><div class="aside-detail"><fa-icon [icon]="faCalendarDays"></fa-icon><span>Termini po izbiri</span></div><div class="aside-detail"><fa-icon [icon]="faClock"></fa-icon><span>Izberi trajanje igre</span></div><div class="aside-detail"><fa-icon [icon]="faLocationDot"></fa-icon><span>Igrišče po svoji izbiri</span></div></aside>
+</section>

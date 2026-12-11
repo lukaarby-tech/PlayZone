@@ -1,0 +1,19 @@
+.court-card{height:100%;overflow:hidden;border:1px solid #e6e9ec;border-radius:16px!important;background:#fff;box-shadow:0 6px 22px rgba(27, 37, 52, .045)!important}
+.court-visual{height:172px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff}
+.court-visual:before,.court-visual:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.32);border-radius:50%;width:180px;height:180px;left:calc(50% - 90px);top:calc(50% - 90px)}
+.court-visual:after{width:90px;height:90px;left:calc(50% - 45px);top:calc(50% - 45px)}
+.visual-football{background:linear-gradient(135deg,#293c5c,#537ca7)}
+.visual-basketball{background:linear-gradient(135deg,#874d2c,#d58b4c)}
+.visual-tennis{background:linear-gradient(135deg,#283959,#6284aa)}
+.visual-volleyball{background:linear-gradient(135deg,#315a81,#78a8c4)}
+.visual-icon{position:relative;z-index:1;font-size:52px;color:rgba(255,255,255,.92);text-shadow:0 3px 16px rgba(0,0,0,.16)}
+.visual-sport,.visual-availability{position:absolute;z-index:1;bottom:14px;left:16px;font-size:11px;font-weight:700;letter-spacing:.03em}
+.visual-availability{left:auto;right:13px;border-radius:20px;background:rgba(255,255,255,.18);padding:6px 9px;backdrop-filter:blur(8px)}
+.court-content{padding:16px 17px 15px!important}
+.court-meta{display:flex;justify-content:space-between;align-items:center;color:#787d86;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.rating{color:#d39a3c;font-size:11px}.rating fa-icon{font-size:10px}
+.court-content h3{margin:11px 0 7px;color:#202938;font:800 17px 'Manrope',sans-serif;letter-spacing:-.4px}
+.court-location{display:flex;align-items:center;gap:7px;margin:0;color:#7a8780;font-size:12px}.court-location fa-icon{color:#49719b}
+.court-bottom{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #edeff1;margin-top:16px;padding-top:12px}
+.court-price{margin:0;color:#202938;font-size:12px}.court-price strong{font:800 19px 'Manrope',sans-serif}.court-price span{color:#8a958e;font-size:11px}
+.court-link{font-size:11px!important;font-weight:700!important;color:#3d638d!important;min-width:0!important;padding:0 5px!important}.court-link fa-icon{margin-left:5px;font-size:10px}

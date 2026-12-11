@@ -1,0 +1,4 @@
+Razsirite vsebino arhiva v glavno mapo projekta PlayZone.
+
+Datoteke bodo dodane v docs/posnetki/.
+Obstojece datoteke v mapi docs ohranite.

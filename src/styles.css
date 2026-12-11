@@ -1,0 +1,18 @@
+:root{
+  --pz-blue:#466c95;
+  --pz-dark:#1d2635;
+  --pz-text:#262e3b;
+  --pz-muted:#7e8b82;
+  --pz-line:#e6e9ec;
+  --pz-soft:#eff3f7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#fff}
+body{margin:0;color:var(--pz-text);font-family:'DM Sans',Arial,sans-serif;background:#fff;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit}
+a{outline-offset:3px}
+.page-shell{min-height:calc(100vh - 78px)}
+.mat-mdc-form-field{--mdc-outlined-text-field-container-shape:10px;--mdc-outlined-text-field-outline-color:#dfe2e7;--mdc-outlined-text-field-hover-outline-color:#7f97b1;--mdc-outlined-text-field-focus-outline-color:#4e7298;--mdc-outlined-text-field-label-text-color:#878c94;--mdc-outlined-text-field-input-text-color:#29313e}
+.mat-mdc-form-field-subscript-wrapper{display:none}
+.mat-mdc-raised-button,.mat-mdc-unelevated-button{box-shadow:none!important}
+@media(max-width:680px){.page-shell{min-height:calc(100vh - 68px)}}

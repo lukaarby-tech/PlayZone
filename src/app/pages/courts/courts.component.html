@@ -1,0 +1,12 @@
+<section class="page-intro"><span class="eyebrow">IZBERI SVOJ PROSTOR ZA IGRO</span><h1>Športna <em>igrišča.</em></h1><p>Oglej si ponudbo igrišč, primerjaj osnovne informacije in poišči prostor za naslednji športni izziv.</p></section>
+<section class="courts-search"><app-search-filter /></section>
+<section class="courts-results"><div class="results-heading"><div><span class="eyebrow">PREDSTAVITVENI IZBOR</span><h2>Igrišča za dober dan.</h2></div><span class="result-count">Primeri igrišč</span></div>
+  <div class="court-grid">
+    <app-court-card [hidden]="!showPtuj" title="Športni park Mestni" sport="Nogomet" location="Ptuj" price="28 €" rating="4,9" availability="Na voljo" visualClass="visual-football" [icon]="faFutbol" />
+    <app-court-card [hidden]="!showMaribor" title="Košarkarsko igrišče Drava" sport="Košarka" location="Maribor" price="18 €" rating="4,8" availability="Na voljo" visualClass="visual-basketball" [icon]="faBasketball" />
+    <app-court-card [hidden]="!showCelje" title="Tenis center Zeleni" sport="Tenis" location="Celje" price="16 €" rating="4,7" availability="Na voljo" visualClass="visual-tennis" [icon]="faTableTennisPaddleBall" />
+    <app-court-card [hidden]="!showMurska" title="Odbojkarsko igrišče Park" sport="Odbojka" location="Murska Sobota" price="22 €" rating="4,6" availability="Na voljo" visualClass="visual-volleyball" [icon]="faVolleyball" />
+  </div>
+  <div class="no-results" [hidden]="!noResults"><strong>Za izbrano lokacijo ali šport ni primerov igrišč.</strong><span>Poskusi z drugim krajem ali izberi »Vsi športi«.</span></div>
+  <p class="demo-note">Prikazani podatki so primeri za predstavitev uporabniškega vmesnika. Filtriranje po kraju in športu deluje nad temi vzorčnimi karticami; dejanska ponudba, cene in razpoložljivost bodo povezane z zalednim delom v nadaljnjem razvoju.</p>
+</section>

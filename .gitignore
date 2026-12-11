@@ -1,0 +1,21 @@
+# Dependencies
+/node_modules
+
+# Build output
+/dist
+/.angular
+/tmp
+/out-tsc
+
+# IDE and OS files
+/.idea
+/.vscode/*
+!.vscode/extensions.json
+.history
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment files
+.env
+.env.*

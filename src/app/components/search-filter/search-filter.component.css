@@ -1,0 +1,11 @@
+.search-panel{position:relative;background:#fff;border:1px solid #e5e8ec;border-radius:18px;padding:24px 25px 22px;box-shadow:0 15px 40px rgba(20, 30, 46, .08)}
+.search-panel-heading{display:flex;align-items:center;gap:12px;margin-bottom:19px}
+.filter-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#e8eef5;color:#466d98}
+.search-panel-heading h2{margin:0;color:#1c2534;font:800 17px 'Manrope',sans-serif}
+.search-panel-heading p{margin:4px 0 0;color:#87938b;font-size:11px}
+.search-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 12px;align-items:center}
+.search-field{width:100%;font-size:12px}.search-field fa-icon{color:#6d829a;margin-right:8px;font-size:13px}
+.search-button{height:51px;padding:0 20px!important;background:#466d97!important;color:#fff!important;border-radius:10px!important;font-size:12px!important;font-weight:700!important;white-space:nowrap;grid-column:3}
+.search-button fa-icon{margin-right:8px}
+@media(max-width:850px){.search-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.search-button{grid-column:1/-1;height:48px}}
+@media(max-width:520px){.search-panel{padding:20px 16px}.search-fields{grid-template-columns:1fr}.search-button{grid-column:auto;width:100%}}

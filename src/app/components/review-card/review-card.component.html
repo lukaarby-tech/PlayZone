@@ -1,0 +1,6 @@
+<mat-card class="review-card" appearance="outlined">
+  <div class="review-top"><span class="review-avatar">{{ initials }}</span><div class="review-person"><strong>{{ name }}</strong><span>{{ date }}</span></div><fa-icon class="quote-mark" [icon]="faQuoteLeft"></fa-icon></div>
+  <div class="review-stars"><fa-icon [icon]="faStar"></fa-icon><fa-icon [icon]="faStar"></fa-icon><fa-icon [icon]="faStar"></fa-icon><fa-icon [icon]="faStar"></fa-icon><fa-icon [icon]="faStar"></fa-icon></div>
+  <p class="review-comment">“{{ comment }}”</p>
+  <span class="review-court">{{ court }}</span>
+</mat-card>

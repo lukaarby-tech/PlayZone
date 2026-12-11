@@ -1,0 +1,46 @@
+<section class="home-hero">
+  <div class="hero-copy">
+    <span class="eyebrow"><span></span> ŠPORT SE ZAČNE TUKAJ</span>
+    <h1>Najdi igrišče.<br><em>Ujemi svoj</em> termin.</h1>
+    <p>Manj časa za iskanje, več časa za igro. Na enem mestu odkrij športna igrišča v svoji bližini in si izberi termin, ki ti ustreza.</p>
+    <div class="hero-actions"><a mat-flat-button class="hero-button" routerLink="/igrisca">Razišči igrišča <fa-icon [icon]="faArrowRight"></fa-icon></a><a class="text-action" routerLink="/o-aplikaciji">Kako deluje PlayZone?</a></div>
+    <div class="hero-proof"><span><fa-icon [icon]="faCircleCheck"></fa-icon> Enostavno iskanje</span><span><fa-icon [icon]="faCircleCheck"></fa-icon> Pregledni termini</span></div>
+  </div>
+  <div class="hero-art" aria-label="Ilustracija športnega igrišča">
+    <div class="art-glow"></div><div class="court-lines"><span class="midline"></span><span class="center-circle"></span><span class="goal goal-left"></span><span class="goal goal-right"></span></div>
+    <div class="art-label"><span class="art-dot"></span><div><strong>Čas je za igro</strong><small>Izberi termin po svojem okusu</small></div></div>
+    <div class="art-ball"><fa-icon [icon]="faFutbol"></fa-icon></div>
+    <div class="art-sticker"><strong>01</strong><span>Najdi svoj<br>prostor za igro</span></div>
+  </div>
+</section>
+
+<section class="search-wrap"><app-search-filter /></section>
+
+<section class="sport-section section-wrap">
+  <div class="section-heading"><div><span class="eyebrow">IZBERI SVOJ ŠPORT</span><h2>Za vsako ekipo<br><em>nekaj dobrega.</em></h2></div><a routerLink="/igrisca" class="see-all">Vsa igrišča <fa-icon [icon]="faArrowRight"></fa-icon></a></div>
+  <div class="sport-grid">
+    <a class="sport-tile football" routerLink="/igrisca"><span><fa-icon [icon]="faFutbol"></fa-icon></span><strong>Nogomet</strong><small>Igrišča za malo in veliko ekipo</small></a>
+    <a class="sport-tile basketball" routerLink="/igrisca"><span><fa-icon [icon]="faBasketball"></fa-icon></span><strong>Košarka</strong><small>Met za metom do zmage</small></a>
+    <a class="sport-tile tennis" routerLink="/igrisca"><span><fa-icon [icon]="faTableTennisPaddleBall"></fa-icon></span><strong>Tenis</strong><small>Čas za dober dvoboj</small></a>
+    <a class="sport-tile volleyball" routerLink="/igrisca"><span><fa-icon [icon]="faVolleyball"></fa-icon></span><strong>Odbojka</strong><small>Skupaj do zadnje točke</small></a>
+  </div>
+</section>
+
+<section class="featured-section section-wrap">
+  <div class="section-heading"><div><span class="eyebrow">PREDLOGI ZA IGRO</span><h2>Igrišča, ki jih<br><em>je vredno poznati.</em></h2></div><a routerLink="/igrisca" class="see-all">Poglej vsa <fa-icon [icon]="faArrowRight"></fa-icon></a></div>
+  <div class="court-grid">
+    <app-court-card title="Športni park Mestni" sport="Nogomet" location="Ptuj" price="28 €" rating="4,9" availability="Na voljo" visualClass="visual-football" [icon]="faFutbol" />
+    <app-court-card title="Košarkarsko igrišče Drava" sport="Košarka" location="Maribor" price="18 €" rating="4,8" availability="Na voljo" visualClass="visual-basketball" [icon]="faBasketball" />
+    <app-court-card title="Tenis center Zeleni" sport="Tenis" location="Celje" price="16 €" rating="4,7" availability="Na voljo" visualClass="visual-tennis" [icon]="faTableTennisPaddleBall" />
+  </div>
+</section>
+
+<section class="how-section">
+  <div class="section-wrap how-inner"><div class="how-intro"><span class="eyebrow">BREZ KOMPLICIRANJA</span><h2>Tri poteze.<br><em>In že si na igrišču.</em></h2><p>PlayZone ti pomaga najti prostor za igro, ne glede na to, ali načrtuješ tekmo s prijatelji ali reden trening.</p><a routerLink="/o-aplikaciji" class="see-all">Več o PlayZone <fa-icon [icon]="faArrowRight"></fa-icon></a></div>
+    <div class="steps"><article><span class="step-number">01</span><div class="step-icon"><fa-icon [icon]="faPeopleGroup"></fa-icon></div><h3>Izberi lokacijo</h3><p>Vpiši kraj, kjer želiš igrati, in izberi šport.</p></article><article><span class="step-number">02</span><div class="step-icon"><fa-icon [icon]="faTrophy"></fa-icon></div><h3>Primerjaj igrišča</h3><p>Oglej si opise, cene, ocene in proste termine.</p></article><article><span class="step-number">03</span><div class="step-icon"><fa-icon [icon]="faCircleCheck"></fa-icon></div><h3>Izberi svoj termin</h3><p>Izberi ustrezen termin in pripravi ekipo na igro.</p></article></div>
+  </div>
+</section>
+
+<section class="review-preview section-wrap"><div class="section-heading"><div><span class="eyebrow">MNENJA IGRAČEV</span><h2>Dobra izkušnja se<br><em>širi naprej.</em></h2></div><a routerLink="/ocene" class="see-all">Vse ocene <fa-icon [icon]="faArrowRight"></fa-icon></a></div><div class="review-grid"><app-review-card name="Nina K." initials="NK" court="Športni park Mestni, Ptuj" comment="Igrišče je bilo urejeno, rezervacija pa pregledna. Super za popoldansko igro s prijatelji." /><app-review-card name="Miha P." initials="MP" court="Košarkarsko igrišče Drava, Maribor" comment="Dobra lokacija in dovolj prostora. Z veseljem se še vrnemo." /></div></section>
+
+<section class="bottom-cta section-wrap"><div><span class="eyebrow">TVOJA NASLEDNJA IGRA ČAKA</span><h2>Naj se dogovor začne<br><em>na PlayZone.</em></h2></div><a mat-flat-button routerLink="/igrisca">Poišči igrišče <fa-icon [icon]="faArrowRight"></fa-icon></a></section>

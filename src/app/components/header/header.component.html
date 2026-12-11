@@ -1,0 +1,20 @@
+<mat-toolbar class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" routerLink="/" aria-label="PlayZone – domov">
+      <span class="brand-mark"><fa-icon [icon]="faFutbol"></fa-icon></span>
+      <span>play<span>zone</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Glavna navigacija">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Domov</a>
+      <a routerLink="/igrisca" routerLinkActive="active">Športna igrišča</a>
+      <a routerLink="/moje-rezervacije" routerLinkActive="active">Moje rezervacije</a>
+      <a routerLink="/o-aplikaciji" routerLinkActive="active">O nas</a>
+      <a routerLink="/kontakt" routerLinkActive="active">Kontakt</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="login-link" routerLink="/prijava">Prijava</a>
+      <a mat-flat-button class="nav-cta" routerLink="/registracija">Ustvari račun</a>
+    </div>
+    <span class="mobile-menu-icon" aria-hidden="true"><fa-icon [icon]="faBars"></fa-icon></span>
+  </div>
+</mat-toolbar>

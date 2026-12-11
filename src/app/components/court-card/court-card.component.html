@@ -1,0 +1,16 @@
+<mat-card class="court-card" appearance="outlined">
+  <div class="court-visual" [class]="'court-visual ' + visualClass">
+    <span class="visual-icon"><fa-icon [icon]="icon"></fa-icon></span>
+    <span class="visual-sport">{{ sport }}</span>
+    <span class="visual-availability">{{ availability }}</span>
+  </div>
+  <mat-card-content class="court-content">
+    <div class="court-meta"><span>{{ sport }}</span><span class="rating"><fa-icon [icon]="faStar"></fa-icon> {{ rating }}</span></div>
+    <h3>{{ title }}</h3>
+    <p class="court-location"><fa-icon [icon]="faLocationDot"></fa-icon>{{ location }}</p>
+    <div class="court-bottom">
+      <p class="court-price"><strong>{{ price }}</strong><span> / ura</span></p>
+      <a mat-button color="primary" routerLink="/rezervacija" class="court-link">Podrobnosti <fa-icon [icon]="faArrowRight"></fa-icon></a>
+    </div>
+  </mat-card-content>
+</mat-card>

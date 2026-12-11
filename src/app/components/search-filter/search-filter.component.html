@@ -1,0 +1,12 @@
+<section class="search-panel" aria-label="Iskanje športnih igrišč">
+  <div class="search-panel-heading"><span class="filter-icon"><fa-icon [icon]="faSliders"></fa-icon></span><div><h2>Najdi svoje igrišče</h2><p>Izberi lokacijo in filtre, ki ti ustrezajo.</p></div></div>
+  <div class="search-fields">
+    <mat-form-field appearance="outline" class="search-field location-field"><mat-label>Lokacija</mat-label><fa-icon matPrefix [icon]="faLocationDot"></fa-icon><input matInput name="location" [(ngModel)]="location" placeholder="Vpiši kraj ali mesto"></mat-form-field>
+    <mat-form-field appearance="outline" class="search-field"><mat-label>Vrsta športa</mat-label><mat-select name="sport" [(ngModel)]="sport"><mat-option value="Vsi športi">Vsi športi</mat-option><mat-option value="Nogomet">Nogomet</mat-option><mat-option value="Košarka">Košarka</mat-option><mat-option value="Tenis">Tenis</mat-option><mat-option value="Odbojka">Odbojka</mat-option></mat-select></mat-form-field>
+    <mat-form-field appearance="outline" class="search-field"><mat-label>Najvišja cena</mat-label><mat-select name="maxPrice" [(ngModel)]="maxPrice"><mat-option value="Vse cene">Vse cene</mat-option><mat-option value="15 €">Do 15 € / uro</mat-option><mat-option value="25 €">Do 25 € / uro</mat-option><mat-option value="40 €">Do 40 € / uro</mat-option></mat-select></mat-form-field>
+    <mat-form-field appearance="outline" class="search-field"><mat-label>Datum</mat-label><fa-icon matPrefix [icon]="faCalendarDays"></fa-icon><input matInput type="date" name="date" [(ngModel)]="date"></mat-form-field>
+    <mat-form-field appearance="outline" class="search-field"><mat-label>Ura</mat-label><mat-select name="time" [(ngModel)]="time"><mat-option value="Poljuben termin">Poljubna ura</mat-option><mat-option value="Dopoldne">Dopoldne</mat-option><mat-option value="Popoldne">Popoldne</mat-option><mat-option value="Zvečer">Zvečer</mat-option></mat-select></mat-form-field>
+    <mat-form-field appearance="outline" class="search-field"><mat-label>Razpoložljivost</mat-label><mat-select name="availability" [(ngModel)]="availability"><mat-option value="Vsa igrišča">Vsa igrišča</mat-option><mat-option value="Samo prosta">Samo prosta igrišča</mat-option></mat-select></mat-form-field>
+    <button mat-flat-button type="button" class="search-button" (click)="searchCourts()"><fa-icon [icon]="faMagnifyingGlass"></fa-icon> Poišči igrišča</button>
+  </div>
+</section>
